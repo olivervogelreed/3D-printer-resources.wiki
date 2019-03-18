@@ -2,6 +2,6 @@ Welcome to the 3D-printer-resources wiki! This is the general repository for 3D 
 
 ## 3D Printers
 
-[TEVO Tarantula](example.com)
+[TEVO Tarantula](TEVO Tarantula)
 
 [Ultimaker2](example.com)
