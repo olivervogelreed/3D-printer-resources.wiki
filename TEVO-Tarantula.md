@@ -7,5 +7,3 @@ Here is a basic rundown of [common 3D printer problems](https://www.simplify3d.c
 
 ## Slicing Profiles
 Slicer profiles are contained in the [following codebase](example.com)
-
--last Updated by Oliver on 18/03/2019, email me at ovogelreed@gmail.com if you have any questions
