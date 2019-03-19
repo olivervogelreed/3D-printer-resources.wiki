@@ -1,6 +1,8 @@
 # TEVO Tarantula 3D printer
 This guide assumes some familiarity with 3D printers in general. This guide will mostly contain links to resources that are much better than what I could write. 
 
+**IMPORTANT:** *As of 19/03/19 the bed is calibrated to be 0.1mm lower than necessary. Please reflect this in the slicer with a -0.1mm offset in the z axis* 
+
 ## How to Use
 If the printer has not been used in a long time or has been printing poorly, first make sure the bed is level. Do this by moving the print head to a corner and adjusting the bed height with a screwdriver until moving a piece of paper between the print head and the bed offers slight resistance. Repeat this for the other 3 corners. 
 
