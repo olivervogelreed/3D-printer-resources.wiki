@@ -6,12 +6,14 @@ If the printer has not been used in a long time or has been printing poorly, fir
 
 Once this has been done use your favourite slicer (a slic3r profile is supplied in this repository) to print [this object](https://www.thingiverse.com/thing:34558). Make sure you scale the object in the slicer to get full bed coverage.
 
-After this the following objects for additional testing if required. Generally just printing a 3DBenchy is fine. 
-- [dimensional accuracy](https://www.thingiverse.com/thing:1278865) (use calipers to measure and then implement in the slic3r and push to this repository)
+After this you can use the following objects for additional testing:
+
 - [3D benchy](https://www.thingiverse.com/thing:763622)
 - [All in one calibration test](https://www.thingiverse.com/thing:2806295)
 
-Any issues that come from these calibration objects troubleshoot using the guides below.
+In generally if the bed is level and a Benchy prints out without issues the printer is ready to go! However if there are issues with the benchy the all in one test or a [stringing test](https://www.thingiverse.com/thing:2080224) to refine [retraction](https://www.simplify3d.com/support/print-quality-troubleshooting/#stringing-or-oozing) be required (see the next section for troubleshooting). 
+
+If dimensional accuracy is required then use the [Cali Cat](https://www.thingiverse.com/thing:1545913) to calibrate your dimensional accuracy. A longer tutorial on dimensional accuracy can be found [here](https://all3dp.com/2/3d-printer-tolerance-test-and-improve-your-3d-printer-s-tolerances/).
 
 ## Troubleshooting
 Here is a [quickstart guide](https://tevonewbieguide.weebly.com/) for the TEVO tarantula. 
