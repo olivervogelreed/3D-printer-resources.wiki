@@ -6,4 +6,4 @@ Here is a [quickstart guide](https://tevonewbieguide.weebly.com/) for the TEVO t
 Here is a basic rundown of [common 3D printer problems](https://www.simplify3d.com/support/print-quality-troubleshooting/). 
 
 ## Slicing Profiles
-Slicer profiles are contained in the [following codebase](example.com)
+Slicer profiles are contained in the [following commit](378f5f5d92eac876a5d88a5a1304cbe75375322e)
