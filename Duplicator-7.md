@@ -1,0 +1,1 @@
+Good wiki guide is located [here](https://3dprinterwiki.info/d7/wanhao-duplicator-d7-sla/)
